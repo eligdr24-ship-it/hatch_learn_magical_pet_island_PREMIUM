@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hatch & Learn: Magical Pet Island</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section class="hero-card">
+      <div class="topbar">
+        <div class="logo-wrap">
+          <div class="logo-star">★</div>
+          <div>
+            <h1>Hatch & Learn</h1>
+            <p>Magical Pet Island</p>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="pill"><span>⭐</span><b id="stars">0</b></div>
+          <div class="pill"><span>💎</span><b>80</b></div>
+          <button class="round-btn" id="soundBtn">🔊</button>
+        </div>
+      </div>
+
+      <div class="world">
+        <aside class="side-menu">
+          <button class="menu-btn active">🏠<span>Home</span></button>
+          <button class="menu-btn">📘<span>Learn</span></button>
+          <button class="menu-btn">🥚<span>Eggs</span></button>
+          <button class="menu-btn">🐾<span>Pets</span></button>
+        </aside>
+
+        <section class="island-stage">
+          <div class="sky-glow"></div>
+          <div class="cloud cloud-a"></div>
+          <div class="cloud cloud-b"></div>
+          <div class="rainbow"></div>
+          <div class="island island-main">
+            <div class="castle"></div>
+            <div class="waterfall"></div>
+            <button class="map-tag castle-tag">Rainbow Castle</button>
+            <button class="map-tag forest-tag">Forest</button>
+            <button class="map-tag meadow-tag">Flower Meadow</button>
+            <button class="map-tag beach-tag">Beach</button>
+            <button class="map-tag mountain-tag">Star Mountain</button>
+          </div>
+          <div class="mini-island sky-island"><span>🔒</span><b>Sky Kingdom</b></div>
+        </section>
+
+        <section class="hatch-panel">
+          <div class="speech">Learn, Play,<br>Hatch, Grow! 💗</div>
+          <div class="pet dragon" id="dragon"><div class="pet-face">😊</div></div>
+          <div class="pet bunny" id="bunny"><div class="pet-face">😍</div></div>
+          <div class="egg-wrap" id="eggWrap">
+            <div class="magic-rings"></div>
+            <div class="egg" id="egg"><span></span></div>
+            <div class="egg-base"></div>
+            <div class="hatch-burst" id="burst">✨</div>
+          </div>
+          <button class="hatch-btn" id="hatchBtn">HATCH!</button>
+          <p class="hint" id="hint">Earn 3 stars to hatch a surprise pet.</p>
+        </section>
+      </div>
+
+      <section class="learning-row">
+        <article class="mini-game active" data-game="count">
+          <h3>1. Count the Apples</h3>
+          <div class="mini-scene apples"><div class="question">How many apples?</div><div class="apple-field">🍎 🍎 🍎 🍎 🍎</div></div>
+          <div class="answers"><button>3</button><button data-correct="true">5</button><button>6</button></div>
+        </article>
+        <article class="mini-game" data-game="color">
+          <h3>2. Find the Color</h3>
+          <div class="mini-scene beach"><div class="question">Tap something BLUE</div><button class="bucket" data-correct="true">🪣</button></div>
+          <div class="answers"><button>Red</button><button data-correct="true">Blue</button><button>Yellow</button></div>
+        </article>
+        <article class="mini-game" data-game="letter">
+          <h3>3. Letter Hunt</h3>
+          <div class="mini-scene letter"><div class="question">Find the letter A</div><div class="letters"><button data-correct="true">A</button><button>F</button><button>K</button></div></div>
+        </article>
+        <article class="mini-game" data-game="shape">
+          <h3>4. Shape Match</h3>
+          <div class="mini-scene shapes"><div class="question">Tap the star</div><button class="shape">🔺</button><button class="shape" data-correct="true">⭐</button><button class="shape">💚</button></div>
+        </article>
+      </section>
+
+      <section class="pet-dock" id="petDock">
+        <button>🍎<span>Feed</span></button>
+        <button>⚽<span>Play</span></button>
+        <button>🧹<span>Clean</span></button>
+        <button>🌙<span>Sleep</span></button>
+        <button>🎩<span>Dress Up</span></button>
+      </section>
+    </section>
+
+    <div class="modal" id="modal">
+      <div class="modal-card">
+        <div class="new-pet" id="newPet">🦄</div>
+        <h2 id="petName">You hatched Luna!</h2>
+        <p>A magical new friend joined your island.</p>
+        <button id="closeModal">Yay!</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
